@@ -1,0 +1,6 @@
+{
+  "name": "Android VPN CI-CD Configurator",
+  "description": "An expert-level code analyzer and GitHub Actions CI/CD pipeline generator tailored specifically for Android VPN projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
